@@ -1,0 +1,142 @@
+*{
+    margin:0; 
+    padding:0; 
+    box-sizing:border-box; 
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white; 
+    padding:20px;
+}
+
+header{
+    text-align:center; 
+    margin-bottom:20px;
+}
+
+header h1{
+    color:#d4af37; 
+    font-size:32px;
+}
+
+header p{
+    color:#aaa; 
+    margin-top:5px;
+}
+
+.filters{
+    text-align:center; 
+    margin-bottom:20px; 
+    display:flex; 
+    flex-wrap:wrap; 
+    justify-content:center; 
+    gap:10px;
+}
+
+.filters button{
+    background:#222; 
+    color:white; 
+    border:1px solid #d4af37; 
+    padding:10px 20px; 
+    border-radius:20px; 
+    cursor:pointer; 
+    font-size:14px;
+}
+
+.filters button.active, .filters button:hover{
+    background:#d4af37; 
+    color:black; 
+    font-weight:bold;
+}
+
+#product-container{
+    display:grid; 
+    grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); 
+    gap:20px;
+}
+
+.card{
+    background:#1a1a1a; 
+    border:1px solid #333; 
+    border-radius:12px; 
+    overflow:hidden; 
+    padding-bottom:15px; 
+    text-align:center;
+}
+
+.card img{
+    width:100%; 
+    height:220px; 
+    object-fit:cover;
+}
+
+.card h3{
+    margin:12px 0 5px; 
+    font-size:18px;
+}
+.card .price{
+    color:#d4af37; 
+    font-weight:bold; 
+    font-size:18px;
+}
+
+.card .category{
+    color:#888; 
+    font-size:13px; 
+    margin:4px 0;
+}
+
+.card .details{
+    background:#222; 
+    margin:10px; 
+    padding:10px; 
+    border-radius:8px; 
+    font-size:13px; 
+    color:#ccc; 
+    text-align:left; 
+    display:none;
+}
+
+.card .details.show{
+    display:block;
+}
+
+.card button{
+    margin:5px; 
+    padding:8px 15px; 
+    border:none; 
+    border-radius:20px; 
+    cursor:pointer; 
+    font-weight:bold;
+}
+
+.btn-details{
+    background:#d4af37; 
+    color:black;
+}
+
+.btn-cart{
+    background:white; 
+    color:black;
+}
+
+#count{
+    text-align:center; 
+    margin-bottom:15px; 
+    color:#d4af37;
+}
+
+
+/* Responsive */
+@media(max-width:480px){
+    #product-container{
+        grid-template-columns:repeat(2,1fr); 
+        gap:10px;
+    }
+
+    .card img{
+        height:140px;
+    }
+}

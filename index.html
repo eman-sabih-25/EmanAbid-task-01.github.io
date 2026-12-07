@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxoria - Product Catalog</title>
+<!-- CSS ko link kiya -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>LUXORIA</h1>
+  <p>Product Catalog - Made with JavaScript Arrays</p>
+</header>
+
+<div class="filters">
+  <button class="active" onclick="filterProducts('all', this)">All Products</button>
+  <button onclick="filterProducts('under20', this)">Under $20</button>
+  <button onclick="filterProducts('bangles', this)">Bangles</button>
+  <button onclick="filterProducts('rings', this)">Rings</button>
+  <button onclick="filterProducts('earrings', this)">Earrings</button>
+  <button onclick="filterProducts('necklace', this)">Necklace</button>
+</div>
+
+<p id="count"></p>
+<div id="product-container"></div>
+
+<!-- JS ko link kiya - Hamesha body ke end me -->
+<script src="script.js"></script>
+</body>
+</html>
